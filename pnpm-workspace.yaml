@@ -15,12 +15,12 @@ catalogs:
     "@actions/core": 3.0.1
 
   dev:
-    "@rspack/cli": 2.3.4
-    "@rspack/core": 2.3.4
+    "@rspack/cli": 2.3.6
+    "@rspack/core": 2.3.6
     oxfmt: 0.80.0
     oxlint: 1.95.0
-    oxlint-tsgolint: 7.0.2008
+    oxlint-tsgolint: 7.0.2009
     typescript: 7.0.2
 
   types:
-    "@types/node": 26.6.10
+    "@types/node": 26.6.11
