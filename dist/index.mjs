@@ -9878,7 +9878,7 @@ module.exports = globalOpts => {
 var __rspack_unused_export;
 
 __rspack_unused_export = ({ value: true });
-__rspack_unused_export = exports.ww = __rspack_unused_export = exports.oC = __rspack_unused_export = exports.GP = __rspack_unused_export = exports.e9 = __rspack_unused_export = exports.l5 = exports.Xc = __rspack_unused_export = exports.M$ = exports.N_ = exports.pF = __rspack_unused_export = exports.Y6 = exports.Nh = exports.CV = exports.KO = exports.XV = __rspack_unused_export = __rspack_unused_export = __rspack_unused_export = exports.J8 = exports.W4 = exports.Wg = exports.TYPE = exports.ERROR = void 0;
+__rspack_unused_export = exports.w = __rspack_unused_export = exports.o = __rspack_unused_export = exports.G = __rspack_unused_export = exports.Q = __rspack_unused_export = exports.R = exports.H = __rspack_unused_export = exports.M = exports.e = exports.p = __rspack_unused_export = exports.Y = exports.N = exports.C = exports.K = exports.X = __rspack_unused_export = __rspack_unused_export = __rspack_unused_export = exports.a = exports.D = exports.W = exports.TYPE = exports.ERROR = void 0;
 const utils_1 = __webpack_require__(3608);
 // C headers
 var ERROR;
@@ -9927,13 +9927,13 @@ var FLAGS;
     FLAGS[FLAGS["TRAILING"] = 128] = "TRAILING";
     // 1 << 8 is unused
     FLAGS[FLAGS["TRANSFER_ENCODING"] = 512] = "TRANSFER_ENCODING";
-})(FLAGS = exports.Wg || (exports.Wg = {}));
+})(FLAGS = exports.W || (exports.W = {}));
 var LENIENT_FLAGS;
 (function (LENIENT_FLAGS) {
     LENIENT_FLAGS[LENIENT_FLAGS["HEADERS"] = 1] = "HEADERS";
     LENIENT_FLAGS[LENIENT_FLAGS["CHUNKED_LENGTH"] = 2] = "CHUNKED_LENGTH";
     LENIENT_FLAGS[LENIENT_FLAGS["KEEP_ALIVE"] = 4] = "KEEP_ALIVE";
-})(LENIENT_FLAGS = exports.W4 || (exports.W4 = {}));
+})(LENIENT_FLAGS = exports.D || (exports.D = {}));
 var METHODS;
 (function (METHODS) {
     METHODS[METHODS["DELETE"] = 0] = "DELETE";
@@ -9993,7 +9993,7 @@ var METHODS;
     METHODS[METHODS["RECORD"] = 44] = "RECORD";
     /* RAOP */
     METHODS[METHODS["FLUSH"] = 45] = "FLUSH";
-})(METHODS = exports.J8 || (exports.J8 = {}));
+})(METHODS = exports.a || (exports.a = {}));
 __rspack_unused_export = [
     METHODS.DELETE,
     METHODS.GET,
@@ -10052,11 +10052,11 @@ __rspack_unused_export = [
     METHODS.GET,
     METHODS.POST,
 ];
-exports.XV = utils_1.enumToMap(METHODS);
-exports.KO = {};
-Object.keys(exports.XV).forEach((key) => {
+exports.X = utils_1.enumToMap(METHODS);
+exports.K = {};
+Object.keys(exports.X).forEach((key) => {
     if (/^H/.test(key)) {
-        exports.KO[key] = exports.XV[key];
+        exports.K[key] = exports.X[key];
     }
 });
 var FINISH;
@@ -10064,15 +10064,15 @@ var FINISH;
     FINISH[FINISH["SAFE"] = 0] = "SAFE";
     FINISH[FINISH["SAFE_WITH_CB"] = 1] = "SAFE_WITH_CB";
     FINISH[FINISH["UNSAFE"] = 2] = "UNSAFE";
-})(FINISH = exports.CV || (exports.CV = {}));
-exports.Nh = [];
+})(FINISH = exports.C || (exports.C = {}));
+exports.N = [];
 for (let i = 'A'.charCodeAt(0); i <= 'Z'.charCodeAt(0); i++) {
     // Upper case
-    exports.Nh.push(String.fromCharCode(i));
+    exports.N.push(String.fromCharCode(i));
     // Lower case
-    exports.Nh.push(String.fromCharCode(i + 0x20));
+    exports.N.push(String.fromCharCode(i + 0x20));
 }
-exports.Y6 = {
+exports.Y = {
     0: 0, 1: 1, 2: 2, 3: 3, 4: 4,
     5: 5, 6: 6, 7: 7, 8: 8, 9: 9,
 };
@@ -10082,28 +10082,28 @@ __rspack_unused_export = {
     A: 0XA, B: 0XB, C: 0XC, D: 0XD, E: 0XE, F: 0XF,
     a: 0xa, b: 0xb, c: 0xc, d: 0xd, e: 0xe, f: 0xf,
 };
-exports.pF = [
+exports.p = [
     '0', '1', '2', '3', '4', '5', '6', '7', '8', '9',
 ];
-exports.N_ = exports.Nh.concat(exports.pF);
-exports.M$ = ['-', '_', '.', '!', '~', '*', '\'', '(', ')'];
-__rspack_unused_export = exports.N_.concat(exports.M$)
+exports.e = exports.N.concat(exports.p);
+exports.M = ['-', '_', '.', '!', '~', '*', '\'', '(', ')'];
+__rspack_unused_export = exports.e.concat(exports.M)
     .concat(['%', ';', ':', '&', '=', '+', '$', ',']);
 // TODO(indutny): use RFC
-exports.Xc = [
+exports.H = [
     '!', '"', '$', '%', '&', '\'',
     '(', ')', '*', '+', ',', '-', '.', '/',
     ':', ';', '<', '=', '>',
     '@', '[', '\\', ']', '^', '_',
     '`',
     '{', '|', '}', '~',
-].concat(exports.N_);
-exports.l5 = exports.Xc.concat(['\t', '\f']);
+].concat(exports.e);
+exports.R = exports.H.concat(['\t', '\f']);
 // All characters with 0x80 bit set to 1
 for (let i = 0x80; i <= 0xff; i++) {
-    exports.l5.push(i);
+    exports.R.push(i);
 }
-__rspack_unused_export = exports.pF.concat(['a', 'b', 'c', 'd', 'e', 'f', 'A', 'B', 'C', 'D', 'E', 'F']);
+__rspack_unused_export = exports.p.concat(['a', 'b', 'c', 'd', 'e', 'f', 'A', 'B', 'C', 'D', 'E', 'F']);
 /* Tokens as defined by rfc 2616. Also lowercases them.
  *        token       = 1*<any CHAR except CTLs or separators>
  *     separators     = "(" | ")" | "<" | ">" | "@"
@@ -10111,27 +10111,27 @@ __rspack_unused_export = exports.pF.concat(['a', 'b', 'c', 'd', 'e', 'f', 'A', '
  *                    | "/" | "[" | "]" | "?" | "="
  *                    | "{" | "}" | SP | HT
  */
-exports.e9 = [
+exports.Q = [
     '!', '#', '$', '%', '&', '\'',
     '*', '+', '-', '.',
     '^', '_', '`',
     '|', '~',
-].concat(exports.N_);
-__rspack_unused_export = exports.e9.concat([' ']);
+].concat(exports.e);
+__rspack_unused_export = exports.Q.concat([' ']);
 /*
  * Verify that a char is a valid visible (printable) US-ASCII
  * character or %x80-FF
  */
-exports.GP = ['\t'];
+exports.G = ['\t'];
 for (let i = 32; i <= 255; i++) {
     if (i !== 127) {
-        exports.GP.push(i);
+        exports.G.push(i);
     }
 }
 // ',' = \x44
-__rspack_unused_export = exports.GP.filter((c) => c !== 44);
-exports.oC = exports.Y6;
-__rspack_unused_export = exports.oC;
+__rspack_unused_export = exports.G.filter((c) => c !== 44);
+exports.o = exports.Y;
+__rspack_unused_export = exports.o;
 var HEADER_STATE;
 (function (HEADER_STATE) {
     HEADER_STATE[HEADER_STATE["GENERAL"] = 0] = "GENERAL";
@@ -10143,7 +10143,7 @@ var HEADER_STATE;
     HEADER_STATE[HEADER_STATE["CONNECTION_CLOSE"] = 6] = "CONNECTION_CLOSE";
     HEADER_STATE[HEADER_STATE["CONNECTION_UPGRADE"] = 7] = "CONNECTION_UPGRADE";
     HEADER_STATE[HEADER_STATE["TRANSFER_ENCODING_CHUNKED"] = 8] = "TRANSFER_ENCODING_CHUNKED";
-})(HEADER_STATE = exports.ww || (exports.ww = {}));
+})(HEADER_STATE = exports.w || (exports.w = {}));
 __rspack_unused_export = {
     'connection': HEADER_STATE.CONNECTION,
     'content-length': HEADER_STATE.CONTENT_LENGTH,
